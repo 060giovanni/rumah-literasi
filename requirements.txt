@@ -1,0 +1,5 @@
+requests>=2.31.0
+
+# opsional, cuma dipakai kalau mau performance_test.py generate chart PNG otomatis.
+# kalau nggak diinstall, skrip tetap jalan normal (cuma skip pembuatan chart).
+matplotlib>=3.7.0
