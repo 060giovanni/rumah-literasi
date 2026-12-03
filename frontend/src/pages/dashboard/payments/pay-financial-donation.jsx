@@ -1,5 +1,5 @@
-import PayDonation from '@/components/payments/pay-donation';
+import PayManualDonation from '@/components/payments/pay-manual-donation';
 
-const PayFinancialDonation = () => <PayDonation type='financial' />;
+const PayFinancialDonation = () => <PayManualDonation type='financial' />;
 
 export default PayFinancialDonation;
